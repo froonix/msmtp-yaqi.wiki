@@ -1,0 +1,1 @@
+[msmtp-yaqi](https://github.com/froonix/msmtp-yaqi/wiki) wiki
