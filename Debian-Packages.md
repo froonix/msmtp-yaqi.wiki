@@ -22,10 +22,10 @@ debuild -us -uc
 ```bash
 sudo apt install build-essential devscripts
 
-wget "https://github.com/froonix/msmtp-yaqi/archive/release-0.0.0-0.tar.gz"
-mv "release-0.0.0-0.tar.gz" "msmtp-yaqi_0.0.0.orig.tar.gz"
+wget "https://github.com/froonix/msmtp-yaqi/archive/release-0.0.0-4.tar.gz"
+mv "release-0.0.0-4.tar.gz" "msmtp-yaqi_0.0.0.orig.tar.gz"
 tar xfv "msmtp-yaqi_0.0.0.orig.tar.gz"
-cd "msmtp-yaqi_0.0.0-0"
+cd "msmtp-yaqi_0.0.0-4"
 
 # Build the package, but don't sign it!
 debuild -us -uc
