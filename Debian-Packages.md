@@ -12,7 +12,7 @@ cd "msmtp-yaqi"
 #git checkout "foobar"
 
 # Build fake tarball for source format quilt...
-tar -c -f ../msmtp-yaqi_0.0.0.orig.tar.xz -a -v --exclude='.git*' ./
+tar -c -f ../msmtp-yaqi_0.0.0.orig.tar.xz -a -v --exclude='.git*' --exclude='debian' ./
 
 # Build the package, but don't sign it!
 debuild -us -uc
