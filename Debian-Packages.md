@@ -1,4 +1,4 @@
-Experimental packages for Debian (use `[arch=all]` in [sources.list](https://manpages.debian.org/apt/sources.list.5.en.html) for other architectures than `amd64`!) can be found in the [Froonix Repository](https://debrep.froonix.org/froonix/) or at the [release page](https://github.com/froonix/msmtp-yaqi.git/releases). Tested at Debian Buster, but there's no guarantee that the package works on every Debian release!
+Experimental packages for Debian (use `[arch=all]` in [sources.list](https://manpages.debian.org/apt/sources.list.5.en.html) for other architectures than `amd64`!) can be found in the [Froonix Repository](https://debrep.froonix.org/froonix/) or at the [release page](https://github.com/froonix/msmtp-yaqi/releases). Tested at Debian Buster, but there's no guarantee that the package works on every Debian release!
 
 ## Build notes
 ### development snapshot
