@@ -1,9 +1,12 @@
 ```bash
+# Show help message
+msmtp-queue -h
+
 # Create queue directory
 mkdir ~/.msmtpq && chmod 0700 ~/.msmtpq
 
 # Enqueue test mail
-echo -e 'To: user@example.net\nFrom: user@example.org\nSubject: Test\n\nHello world!' | msmtpq -t -i
+echo -e 'To: user@example.net\nFrom: user@example.org\nSubject: Test\n\nHello world!' | msmtp-yaqi -t -i
 
 # View mail queue
 msmtp-queue
