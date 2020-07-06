@@ -2,6 +2,11 @@
 # Show help message
 msmtp-queue -h
 
+# Create example config file
+./msmtp-queue -e > ~/.msmtpq.conf
+```
+
+```bash
 # Create queue directory
 mkdir ~/.msmtpq && chmod 0700 ~/.msmtpq
 
