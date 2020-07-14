@@ -1,14 +1,12 @@
 ```bash
+# Create queue directory
+mkdir ~/.msmtpq && chmod 0700 ~/.msmtpq
+
 # Show help message
 msmtp-queue -h
 
-# Create example config file
-./msmtp-queue -e > ~/.msmtpq.conf
-```
-
-```bash
-# Create queue directory
-mkdir ~/.msmtpq && chmod 0700 ~/.msmtpq
+## Create example config file
+#./msmtp-queue -e > ~/.msmtpq.conf
 
 # Enqueue test mail
 echo -e 'To: user@example.net\nFrom: user@example.org\nSubject: Test\n\nHello world!' | msmtp-yaqi -t -i
