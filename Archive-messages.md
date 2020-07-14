@@ -27,6 +27,6 @@ msmtp-queue -r
 
 ## Delete old messages
 ```bash
-# Delete old messages in archive after 28 days...
-find -P ~/.msmtp-archive -type f -name '*.eml' -mtime +28 -print -delete
+# Delete old messages in archive after 7 days...
+find -P ~/.msmtp-archive -type f -name '*.eml' -mtime +7 -print -delete
 ```
