@@ -18,6 +18,22 @@ msmtp-queue
 msmtp-queue -f
 ```
 
+<!--
+## Run queue
+There are two ways to run the queue.
+
+### Daemon mode
+Starting with `v0.2.0` there's a new daemon mode.
+
+```bash
+# crontab -e
+@reboot /usr/bin/msmtp-yaqi --daemon
+```
+
+### Cronjob
+Alternatively use a regular cronjob.
+-->
+
 ## Run queue by cronjob
 ```bash
 # crontab -e
